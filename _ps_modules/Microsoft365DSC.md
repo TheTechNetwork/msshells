@@ -2,7 +2,7 @@
 order: 16
 toAdminister: Microsoft 365
 name: Microsoft365DSC
-stableVersion: 1.24.904.1
+stableVersion: 2.26.1104.1
 previewVersion: N/A
 howToInstallPre: >
   N/A
