@@ -2,8 +2,8 @@
 order: 0
 toAdminister: Microsoft Teams
 name: MicrosoftTeams
-stableVersion: 8.0.0
-previewVersion: 8.0.2-preview
+stableVersion: 8.1.0
+previewVersion: 8.1.1-preview
 howToInstallPre: >
   ```Install-Module MicrosoftTeams -RequiredVersion 4.6.1-preview -AllowPrerelease```
 howToConnect: >
